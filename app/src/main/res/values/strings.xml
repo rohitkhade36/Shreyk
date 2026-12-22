@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">ShreyankTV</string>
+    <string name="tagline">Live Global Television</string>
+    <string name="cd_shreyank_logo">ShreyankTV emerald S logo</string>
+    <string name="cd_hero_backdrop">ShreyankTV live broadcast studio backdrop</string>
+    <string name="cd_channel_logo">Channel logo</string>
+    <string name="cd_favorite_toggle">Toggle favorite channel</string>
+    <string name="cd_play_channel">Play live channel</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search channels</string>
+    <string name="cd_refresh">Refresh channel catalog</string>
+    <string name="cd_previous_channel">Previous channel</string>
+    <string name="cd_next_channel">Next channel</string>
+    <string name="cd_aspect_ratio">Switch aspect ratio</string>
+    <string name="cd_mute_toggle">Toggle mute</string>
+    <string name="cd_pause_toggle">Pause or resume stream</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_live">Live Grid</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_account">Profile</string>
+    <string name="auth_local_notice">Profiles, favorites, and watch history are saved locally on this TV device.</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="watch_now">Watch Live</string>
+    <string name="browse_grid">Browse Channels</string>
+    <string name="live_badge">LIVE</string>
+    <string name="loading_channels">Syncing live channels from iptv-org…</string>
+    <string name="retry">Retry</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="add_playlist">Add M3U Playlist</string>
+</resources>

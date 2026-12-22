@@ -1,0 +1,6 @@
+{
+  "name": "ShreyankTV",
+  "description": "Smart TV IPTV streaming app with Android TV UI, D-pad remote control navigation, responsive channel grid, live HLS playback via iptv-org, and Google Sign-In.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
